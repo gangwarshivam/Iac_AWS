@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+# Netflix-clone-E2E-CI-CD
+=======
 # Iac_AWS
 
 Stage View:
@@ -679,3 +682,4 @@ netflix-instance-public-ip = "13.233.179.196"
 [Pipeline] // node
 [Pipeline] End of Pipeline
 Finished: SUCCESS
+>>>>>>> e32b6d8bc9871eb2a5b7ff7c6c1a94a830ad6f99
